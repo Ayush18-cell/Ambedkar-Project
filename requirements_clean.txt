@@ -1,0 +1,24 @@
+﻿langchain
+langchain-community
+chromadb
+sentence-transformers
+python-dotenv
+pypdf
+huggingface-hub
+transformers
+
+# Notes:
+# - The original file included model/runtime descriptions (e.g. "HuggingFace embeddings (MiniLM-L6-v2)"
+#   and "Ollama (Mistral 7B LLM)". Those are not pip packages and must not appear as package
+#   lines in requirements files. Use packages above (sentence-transformers / huggingface-hub / transformers)
+#   to load models at runtime. Example:
+#     from sentence_transformers import SentenceTransformer
+#     model = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
+#
+# - Ollama is an external LLM runtime (not a Python package). Install it separately and run it
+#   alongside your app if you need the Mistral 7B model. See https://ollama.com/docs for install
+#   instructions for your platform.
+#
+# If you want to pin versions, replace lines with e.g.:
+# langchain==1.0.7
+# transformers>=4.57.1
